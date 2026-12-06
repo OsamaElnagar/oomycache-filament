@@ -1,5 +1,14 @@
 # Release Notes
 
+## 0.1.7 - 2026-12-06
+
+### Changed
+
+- The `osamaelnagar/oomycache` constraint is now `^0.1 || ^0.2`, so the bridge resolves alongside core
+  0.2.0 (batched version-token reads, per-request memos, per-model invalidation listeners). No bridge
+  code changed: the studio reads tokens through `VersionStore::get()` and `VersionStore::global()`,
+  which 0.2.0 keeps unchanged.
+
 ## 0.1.6 - 2026-11-17
 
 ### Added
